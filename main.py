@@ -20,6 +20,7 @@ assert TEXT.strip() == TEXT
 def main():
     # Revision: an excuse lands once; no second sentence to hide in.
     assert TEXT.count(".") == 1, "excuse must be a single sentence"
+    assert "birthday" in TEXT, "excuse must name the occasion"
     assert 1 <= len(TEXT) <= CAP, f"{len(TEXT)} chars over cap {CAP}"
     print(f"birthday-excuse-line: {len(TEXT)}/{CAP} chars")
     os.makedirs("/output", exist_ok=True)
